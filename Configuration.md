@@ -9,7 +9,7 @@ The server side has two entry applications, each uses its own user secrets/envir
     "Auth_SqlServer": "Server=.;Database=AuthDatabaseName;Trusted_Connection=True;MultipleActiveResultSets=true;",
     "Auth_MySql": "server=localhost;database=authdatabasename;user=someuser;password=somepass"
   },
-  "EfProvider": "SqlServer", // Or "MySql"
+  "EfProvider": "SqlServer", //Or "MySql"
   "Clients": [
     {
       "ClientId": "dscribe",
@@ -39,8 +39,10 @@ The server side has two entry applications, each uses its own user secrets/envir
   },
   "EfProvider": "SqlServer",
   "GlobalConfiguration": {
-    "ImplementationsDirectory": "c:\\dscribe\code", // any path on your computer should allow read/write to the user running server app
-    "TempDirectory": "c:\dscribe\temp" //  any path on your computer should allow read/write to the user running server app
+    "ImplementationsDirectory": "c:\\dscribe\\code", //any path on server computer, should allow read/write to the user running server app
+    "TempDirectory": "c:\\
+***
+dscribe\temp" //any path on server computer, should allow read/write to the user running server app
   }
 }
 ```
