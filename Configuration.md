@@ -46,3 +46,7 @@ dscribe\temp" //any path on server computer, should allow read/write to the user
   }
 }
 ```
+
+# Client
+
+The demo app has `environment.ts` and `environment.prod.ts`. These can be used to configure different server urls for your development and production environments.
