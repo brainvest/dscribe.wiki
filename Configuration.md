@@ -35,7 +35,8 @@ The server side has two entry applications, each uses its own user secrets/envir
 {
   "ConnectionStrings": {
     "Engine_SqlServer": "Server=.;Database=MetadataDatabaseName;Trusted_Connection=True;MultipleActiveResultSets=True;",
-    "Engine_MySql": "server=localhost;database=metadatadatabasename;user=someuser;password=somepass"
+    "Engine_MySql": "server=localhost;database=metadatadatabasename;user=someuser;password=somepass",
+    "DefaultLob": "Server=localhost;Database=lobdatabasename;Trusted_Connection=True;MultipleActiveResultSets=True;"
   },
   "EfProvider": "SqlServer",
   "GlobalConfiguration": {
