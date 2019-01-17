@@ -34,8 +34,7 @@ The server side has two entry applications, each uses its own user secrets/envir
 ```json
 {
   "ConnectionStrings": {
-    "Engine_SqlServer": "Server=.;Database=MetadataDatabaseName;Trusted_Connection=True;MultipleActiveResultSets=True;",
-    "Engine_MySql": "server=localhost;database=metadatadatabasename;user=someuser;password=somepass",
+    "Metadata": "Server=.;Database=MetadataDatabaseName;Trusted_Connection=True;MultipleActiveResultSets=True;",
     "DefaultLob": "Server=localhost;Database=lobdatabasename;Trusted_Connection=True;MultipleActiveResultSets=True;"
   },
   "EfProvider": "SqlServer",
